@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My profile — Exhibitor</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous" />
+    <link href="../assets/css/theme.css" rel="stylesheet" />
+  </head>
+  <body class="bg-light" data-assets="../">
+    <div class="d-flex flex-column flex-md-row min-vh-100">
+      <div class="d-none d-md-block" style="width: 260px; flex-shrink: 0">
+        <div class="js-exhibitor-sidebar exhibitor-sidebar position-sticky top-0 h-100 overflow-auto"></div>
+      </div>
+      <main class="flex-grow-1 p-4 p-md-5">
+        <header class="d-md-none mb-3"><a class="btn btn-outline-secondary btn-sm" href="index.html">← Menu</a></header>
+        <h1 class="h3">My profile</h1>
+        <p class="text-muted small">Update company details, booth information, and service regions (static mock).</p>
+        <div class="card border-0 shadow-sm mt-4">
+          <div class="card-body">
+            <div class="row g-3">
+              <div class="col-md-6"><label class="form-label">Company name</label><input type="text" class="form-control" value="Mindray" readonly /></div>
+              <div class="col-md-6"><label class="form-label">Hall / Stall</label><input type="text" class="form-control" value="Hall 1 · A-12" readonly /></div>
+              <div class="col-12"><label class="form-label">Brief description</label><textarea class="form-control" rows="3" readonly>Global leader in medical devices…</textarea></div>
+            </div>
+            <button type="button" class="btn btn-primary mt-3" disabled>Save (connect backend)</button>
+          </div>
+        </div>
+      </main>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <script src="../assets/js/exhibitor-layout.js"></script>
+  </body>
+</html>

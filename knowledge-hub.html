@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Knowledge Hub — Medicall</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous" />
+    <link href="assets/css/theme.css" rel="stylesheet" />
+  </head>
+  <body class="d-flex flex-column min-vh-100 bg-light" data-page="hub" data-assets="">
+    <div id="site-navbar"></div>
+    <main class="flex-grow-1 py-5">
+      <div class="container">
+        <h1 class="display-6 fw-semibold mb-2">Knowledge Hub</h1>
+        <p class="text-muted col-lg-8">Buyer guides, expo news, and industry trends.</p>
+        <div class="row g-4 mt-2" id="hub-grid"></div>
+      </div>
+    </main>
+    <div id="site-footer"></div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <script src="assets/js/taxonomy.js"></script>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/app-helpers.js"></script>
+    <script src="assets/js/storage.js"></script>
+    <script src="assets/js/layout.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        var g = document.getElementById("hub-grid");
+        if (!g || !window.MEDICALL_DATA) return;
+        g.innerHTML = MEDICALL_DATA.articles
+          .map(function (a) {
+            return (
+              '<div class="col-md-6 col-lg-4">' +
+              '<a class="card h-100 border shadow-sm text-decoration-none card-hover overflow-hidden" href="article.html?id=' +
+              encodeURIComponent(a.id) +
+              '">' +
+              '<div class="ratio ratio-16x9 bg-secondary bg-opacity-10 d-flex align-items-center justify-content-center display-4 text-muted">📰</div>' +
+              '<div class="card-body">' +
+              '<span class="badge bg-primary">' +
+              a.category +
+              "</span>" +
+              '<h2 class="h5 text-dark mt-2">' +
+              a.title +
+              "</h2>" +
+              '<p class="small text-muted">' +
+              a.excerpt +
+              "</p>" +
+              '<p class="small text-muted mb-0">' +
+              a.author +
+              " · " +
+              a.date +
+              "</p></div></a></div>"
+            );
+          })
+          .join("");
+      });
+    </script>
+  </body>
+</html>

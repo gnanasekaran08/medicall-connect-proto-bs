@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FAQ — Medicall</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous" />
+    <link href="assets/css/theme.css" rel="stylesheet" />
+  </head>
+  <body class="d-flex flex-column min-vh-100 bg-light" data-page="faq" data-assets="">
+    <div id="site-navbar"></div>
+    <main class="flex-grow-1 py-5">
+      <div class="container col-lg-8">
+        <h1 class="h2 mb-4">Frequently asked questions</h1>
+        <div class="accordion" id="faqAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#q1">Is Medicall only for large hospitals?</button>
+            </h2>
+            <div id="q1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">No. From single clinics to multi-specialty chains, buyers use Medicall to discover vetted exhibitors and compare equipment across editions.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2">How do I book a meeting with an exhibitor?</button>
+            </h2>
+            <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Open any product page and use <strong>Book meeting</strong> to choose a day and time slot. This prototype saves requests locally for demonstration.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3">What does “Medicall verified” mean?</button>
+            </h2>
+            <div id="q3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Exhibitors participating in Medicall expos go through an approval process. On this prototype site, all sample exhibitors represent that curated catalogue.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q4">Can I compare multiple products?</button>
+            </h2>
+            <div id="q4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Yes. Use <strong>Compare</strong> on product cards (up to four products). Open the <a href="compare.html">Compare</a> page to review your tray.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <div id="site-footer"></div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <script src="assets/js/taxonomy.js"></script>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/app-helpers.js"></script>
+    <script src="assets/js/storage.js"></script>
+    <script src="assets/js/layout.js"></script>
+  </body>
+</html>

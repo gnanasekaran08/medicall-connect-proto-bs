@@ -1,0 +1,129 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap");
+
+:root {
+  --bs-primary: #e8450a;
+  --bs-primary-rgb: 232, 69, 10;
+  --bs-link-color: #e8450a;
+  --bs-link-hover-color: #c73a08;
+  --medicall-cream: #fffbef;
+  --medicall-orange: #e8450a;
+  --medicall-red: #c0392b;
+  --medicall-yellow: #f5c518;
+}
+
+body {
+  font-family: "Montserrat", system-ui, sans-serif;
+}
+
+.bg-medicall-cream {
+  background-color: var(--medicall-cream);
+}
+
+.text-brand-orange {
+  color: var(--medicall-orange) !important;
+}
+
+.rounded-xl {
+  border-radius: 0.75rem !important;
+}
+
+.rounded-2xl {
+  border-radius: 1rem !important;
+}
+
+.hero-strip {
+  background-color: var(--medicall-orange);
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.75rem 2rem rgba(0, 0, 0, 0.12);
+}
+
+.navbar-sticky {
+  backdrop-filter: blur(8px);
+  background-color: rgba(var(--bs-body-bg-rgb), 0.92) !important;
+}
+
+.exhibitor-sidebar {
+  background-color: #1a1a1a;
+  color: #fff;
+  min-height: 100vh;
+}
+.exhibitor-sidebar a {
+  color: rgba(255, 255, 255, 0.75);
+  text-decoration: none;
+}
+.exhibitor-sidebar a:hover,
+.exhibitor-sidebar a.active {
+  color: #fff;
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+/* Visitor search + product cards — closer to React UI */
+.pb-6 {
+  padding-bottom: 4.5rem;
+}
+@media (min-width: 992px) {
+  .pb-6 {
+    padding-bottom: 5.5rem;
+  }
+}
+
+.medicall-subcat-label {
+  font-size: 0.6875rem;
+  letter-spacing: 0.06em;
+  color: var(--medicall-orange);
+}
+
+.medicall-made-in-india {
+  background: #fde047 !important;
+  color: #713f12 !important;
+  font-size: 0.625rem;
+  font-weight: 800;
+}
+
+.medicall-badge-hall {
+  background: rgba(232, 69, 10, 0.14) !important;
+  color: var(--medicall-orange) !important;
+  font-weight: 700;
+}
+
+.medicall-badge-stall {
+  background: rgba(245, 197, 40, 0.45) !important;
+  color: #292524 !important;
+  font-weight: 700;
+}
+
+.medicall-chevron {
+  display: inline-block;
+  transition: transform 0.15s ease;
+}
+.medicall-chevron-open {
+  transform: rotate(90deg);
+}
+
+.search-sidebar-sticky {
+  position: sticky;
+  top: 5.5rem;
+  max-height: calc(100vh - 6rem);
+  overflow-y: auto;
+}
+
+.medicall-product-card:hover {
+  box-shadow: 0 0.5rem 2rem rgba(0, 0, 0, 0.1) !important;
+  transform: translateY(-3px);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+#medicall-help-fab {
+  transition: bottom 0.2s ease;
+}
